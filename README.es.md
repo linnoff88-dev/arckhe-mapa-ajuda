@@ -1,6 +1,6 @@
 # mapa-ajuda
 
-[![Mapa de Ayuda](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Mapa de Ayuda](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mapa-ajuda/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ mapa-ajuda es un modelo listo de centro de ayuda para sitios, cursos, comunidade
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-mapa-ajuda/guia/es/**
 
 Modelo de **centro de ayuda en formato de mapa**: la persona elige el problema que tiene ahora y recibe un camino en orden, con preguntas de sí o no y el enlace correcto en cada etapa. Una página HTML, sin build y sin servidor, con ilustración 3D en cada tarjeta (opcional: sin imagen, la tarjeta usa un ícono).
 
-**En vivo (ejemplo del ecosistema ARCKHÉ):** https://linnoff88-dev.github.io/arckhe-/
-**Ejemplo genérico:** https://linnoff88-dev.github.io/arckhe-/?config=exemplos/config.vazio.js
+**En vivo (ejemplo del ecosistema ARCKHÉ):** https://linnoff88-dev.github.io/arckhe-mapa-ajuda/arckhe-/
+**Ejemplo genérico:** https://linnoff88-dev.github.io/arckhe-mapa-ajuda/arckhe-/?config=exemplos/config.vazio.js
 
 ## Cómo usar
 

@@ -42,7 +42,7 @@ O que dá força ao padrêo sêo três coisas:
 
 - Comunidade, escola ou curso com muitos materiais espalhados.
 - Produto com suporte sobrecarregado por perguntas repetidas.
-- Ecossistema com vários sites (como o ARCKHÉ: ARCKHÉ AI, ARCKHÉ.pro, ARCKHÉ.vip, eventos, aventura, news, busca), em que o visitante nêo sabe qual site resolve o problema dele.
+- Ecossistema com vários sites (como o ARCKHÉ: ARCKHÉ AI, ARCKHÉ AI, ARCKHÉ.vip, eventos, aventura, news, busca), em que o visitante nêo sabe qual site resolve o problema dele.
 
 ## 5. Como escrever um bom caminho
 

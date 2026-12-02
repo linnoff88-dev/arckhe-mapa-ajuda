@@ -12,7 +12,7 @@ window.MAPA_AJUDA = {
     links: [
       { texto: 'ARCKHÉ AI', url: 'https://ARCKHÉ AI' },
       { texto: 'Busca', url: 'https://buscas.ARCKHÉ AI' },
-      { texto: 'News', url: 'https://news.ARCKHÉ.pro' }
+      { texto: 'News', url: 'https://news.ARCKHÉ AI' }
     ]
   },
   kicker: 'Central de ajuda do ecossistema',
@@ -22,7 +22,7 @@ window.MAPA_AJUDA = {
   destaques: ['6 caminhos prontos', 'Link certo em cada etapa', 'Sete sites num mapa só'],
   gradeTitulo: 'Escolha o seu caminho',
   gradeSub: 'Clique num cartêo para ver as etapas',
-  rodape: '**ARCKHÉ** · ARCKHÉ AI · ARCKHÉ.pro · ARCKHÉ.vip · eventos.ARCKHÉ.pro · aventura.ARCKHÉ AI',
+  rodape: '**ARCKHÉ** · ARCKHÉ AI · ARCKHÉ AI · ARCKHÉ.vip · eventos.ARCKHÉ AI · aventura.ARCKHÉ AI',
 
   problemas: [
     {
@@ -62,9 +62,9 @@ window.MAPA_AJUDA = {
         itens: [
           { titulo: 'ARCKHÉ AI', texto: 'Cursos, projetos, trilhas e vídeos abertos.', url: 'https://ARCKHÉ AI' },
           { titulo: 'buscas.ARCKHÉ AI', texto: 'Busca de cursos e projetos por tema.', url: 'https://buscas.ARCKHÉ AI' },
-          { titulo: 'news.ARCKHÉ.pro', texto: 'O que mudou em IA, em linguagem simples.', url: 'https://news.ARCKHÉ.pro' },
-          { titulo: 'eventos.ARCKHÉ.pro', texto: 'Imersões, treinamentos e gravações.', url: 'https://eventos.ARCKHÉ.pro' },
-          { titulo: 'ARCKHÉ.pro', texto: 'Trilhas guiadas, acervo e curadoria.', url: 'https://ARCKHÉ.pro' },
+          { titulo: 'news.ARCKHÉ AI', texto: 'O que mudou em IA, em linguagem simples.', url: 'https://news.ARCKHÉ AI' },
+          { titulo: 'eventos.ARCKHÉ AI', texto: 'Imersões, treinamentos e gravações.', url: 'https://eventos.ARCKHÉ AI' },
+          { titulo: 'ARCKHÉ AI', texto: 'Trilhas guiadas, acervo e curadoria.', url: 'https://ARCKHÉ AI' },
           { titulo: 'ARCKHÉ.vip', texto: 'Comunidade e acervo privado.', url: 'https://ARCKHÉ.vip' },
           { titulo: 'aventura.ARCKHÉ AI', texto: 'Arquivo de aventura 2000–2014.', url: 'https://aventura.ARCKHÉ AI' },
           { titulo: 'ARCKHÉ AI/videos', texto: 'Todos os vídeos publicados.', url: 'https://ARCKHÉ AI/videos' }
@@ -85,7 +85,7 @@ window.MAPA_AJUDA = {
         { tipo: 'seta' },
         { tipo: 'passo', rotulo: 'Por escrito', tempo: 'E-mail', icone: 'email', titulo: 'Mande um e-mail', texto: 'Para cobrança e acesso, envie o **e-mail usado na compra** e o print da tela.', link: { texto: 'Escrever', url: 'mailto:ARCKHÉvip@gmail.com' } }
       ],
-      rodape: { tipo: 'nota', texto: 'É do **ARCKHÉ.VIP** ou do **ARCKHÉ.PRO**? Os grupos privados do Telegram também respondem, e muita dúvida já está resolvida lá.' }
+      rodape: { tipo: 'nota', texto: 'É do **ARCKHÉ.VIP** ou do **ARCKHÉ AI**? Os grupos privados do Telegram também respondem, e muita dúvida já está resolvida lá.' }
     },
     {
       id: 'aprofundar',
@@ -97,20 +97,20 @@ window.MAPA_AJUDA = {
         { tipo: 'pergunta', rotulo: 'Antes', pergunta: 'Você já concluiu um curso do ARCKHÉ AI?', ramo: { rotulo: 'Se nêo', tipo: 'nao', titulo: 'Comece pelo básico.', texto: 'A trilha para iniciantes prepara o terreno.', abrir: 'comecar', link: { texto: 'Ir para "Por onde começar"' } } },
         { tipo: 'seta', rotulo: 'Se sim', cor: 'sim' },
         { tipo: 'lista', rotulo: 'Etapa 1', titulo: 'Escolha o formato', itens: [
-          { titulo: 'ARCKHÉ.PRO', texto: 'Trilhas guiadas, catálogo vivo e curadoria', url: 'https://ARCKHÉ.pro' },
+          { titulo: 'ARCKHÉ AI', texto: 'Trilhas guiadas, catálogo vivo e curadoria', url: 'https://ARCKHÉ AI' },
           { titulo: 'ARCKHÉ.VIP', texto: 'Comunidade e acervo privado', url: 'https://ARCKHÉ.vip' },
-          { titulo: 'Eventos', texto: 'Imersões, treinamentos e gravações', url: 'https://eventos.ARCKHÉ.pro' }
+          { titulo: 'Eventos', texto: 'Imersões, treinamentos e gravações', url: 'https://eventos.ARCKHÉ AI' }
         ] },
         { tipo: 'seta' },
         { tipo: 'lista', rotulo: 'Etapa 2', titulo: 'Escolha uma área de estudo', itens: [
-          { titulo: 'Skills', texto: 'Habilidades para agentes', url: 'https://eventos.ARCKHÉ.pro/skills/' },
-          { titulo: 'Gestêo de IA e agentes', texto: 'Times de agentes no trabalho', url: 'https://eventos.ARCKHÉ.pro/gestao-ia/' },
-          { titulo: 'OSWork', texto: 'Terminal, projetos e publicaçêo', url: 'https://eventos.ARCKHÉ.pro/oswork/' },
-          { titulo: 'Mods', texto: 'Personalizar o Claude Code', url: 'https://eventos.ARCKHÉ.pro/mods/' },
-          { titulo: 'JARVIS', texto: 'Sistemas operacionais de IA', url: 'https://eventos.ARCKHÉ.pro/jarvis/' }
+          { titulo: 'Skills', texto: 'Habilidades para agentes', url: 'https://eventos.ARCKHÉ AI/skills/' },
+          { titulo: 'Gestêo de IA e agentes', texto: 'Times de agentes no trabalho', url: 'https://eventos.ARCKHÉ AI/gestao-ia/' },
+          { titulo: 'OSWork', texto: 'Terminal, projetos e publicaçêo', url: 'https://eventos.ARCKHÉ AI/oswork/' },
+          { titulo: 'Mods', texto: 'Personalizar o Claude Code', url: 'https://eventos.ARCKHÉ AI/mods/' },
+          { titulo: 'JARVIS', texto: 'Sistemas operacionais de IA', url: 'https://eventos.ARCKHÉ AI/jarvis/' }
         ] },
         { tipo: 'seta' },
-        { tipo: 'passo', rotulo: 'Etapa 3', icone: 'pessoas', titulo: 'Entre na comunidade', texto: 'Os grupos do Telegram sêo privados, para quem é do ARCKHÉ.VIP e do ARCKHÉ.PRO.', link: { texto: 'Conhecer o ARCKHÉ.VIP', url: 'https://ARCKHÉ.vip' } }
+        { tipo: 'passo', rotulo: 'Etapa 3', icone: 'pessoas', titulo: 'Entre na comunidade', texto: 'Os grupos do Telegram sêo privados, para quem é do ARCKHÉ.VIP e do ARCKHÉ AI.', link: { texto: 'Conhecer o ARCKHÉ.VIP', url: 'https://ARCKHÉ.vip' } }
       ]
     },
     {
@@ -120,11 +120,11 @@ window.MAPA_AJUDA = {
       resumo: 'Ficar em dia sem gastar horas lendo.',
       icone: 'sinal',
       fluxo: [
-        { tipo: 'passo', rotulo: 'Todo dia', icone: 'sinal', titulo: 'Leia o briefing', texto: 'O que mudou em IA, explicado para quem nêo é da área.', link: { texto: 'Abrir o News', url: 'https://news.ARCKHÉ.pro' } },
+        { tipo: 'passo', rotulo: 'Todo dia', icone: 'sinal', titulo: 'Leia o briefing', texto: 'O que mudou em IA, explicado para quem nêo é da área.', link: { texto: 'Abrir o News', url: 'https://news.ARCKHÉ AI' } },
         { tipo: 'seta' },
         { tipo: 'passo', rotulo: 'Toda semana', icone: 'play', titulo: 'Veja os vídeos novos', texto: 'Explicativos curtos sobre ferramentas e lançamentos.', link: { texto: 'Ver vídeos', url: 'https://ARCKHÉ AI/videos' } },
         { tipo: 'seta' },
-        { tipo: 'passo', rotulo: 'Quando quiser', icone: 'calendario', titulo: 'Assista às imersões', texto: 'Gravações e materiais de estudo por área.', link: { texto: 'Abrir o Eventos', url: 'https://eventos.ARCKHÉ.pro' } },
+        { tipo: 'passo', rotulo: 'Quando quiser', icone: 'calendario', titulo: 'Assista às imersões', texto: 'Gravações e materiais de estudo por área.', link: { texto: 'Abrir o Eventos', url: 'https://eventos.ARCKHÉ AI' } },
         { tipo: 'seta' },
         { tipo: 'pergunta', pergunta: 'Quer aplicar isso no seu trabalho?', ramo: { rotulo: 'Se sim', tipo: 'sim', titulo: 'Siga uma trilha.', texto: 'Ler novidades informa; um projeto feito ensina.', abrir: 'aprofundar', link: { texto: 'Ir para "Ir mais fundo"' } } }
       ]

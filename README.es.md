@@ -1,6 +1,6 @@
 # mapa-ajuda
 
-[![Mapa de Ayuda](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mapa-ajuda/guia/es/)
+[![Mapa de Ayuda](https://linnoff88-dev.github.io/arckhe-mapa-ajuda/guia/)](https://linnoff88-dev.github.io/arckhe-mapa-ajuda/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

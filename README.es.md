@@ -14,8 +14,8 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 
 Modelo de **centro de ayuda en formato de mapa**: la persona elige el problema que tiene ahora y recibe un camino en orden, con preguntas de sí o no y el enlace correcto en cada etapa. Una página HTML, sin build y sin servidor, con ilustración 3D en cada tarjeta (opcional: sin imagen, la tarjeta usa un ícono).
 
-**En vivo (ejemplo del ecosistema ARCKHÉ):** https://linnoff88-dev.github.io/arckhe-mapa-ajuda/arckhe-/
-**Ejemplo genérico:** https://linnoff88-dev.github.io/arckhe-mapa-ajuda/arckhe-/?config=exemplos/config.vazio.js
+**En vivo (ejemplo del ecosistema ARCKHÉ):** https://linnoff88-dev.github.io/arckhe-mapa-ajuda/
+**Ejemplo genérico:** https://linnoff88-dev.github.io/arckhe-mapa-ajuda/?config=exemplos/config.vazio.js
 
 ## Cómo usar
 

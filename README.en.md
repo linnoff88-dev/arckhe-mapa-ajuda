@@ -14,8 +14,8 @@ Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-ma
 
 A template for a **help center in the form of a map**: the person picks the problem they have right now and gets a path in order, with yes-or-no questions and the right link at each step. One HTML page, no build and no server, with a 3D illustration on each card (optional: with no image, the card uses an icon).
 
-**Live (ARCKHÉ ecosystem example):** https://linnoff88-dev.github.io/arckhe-mapa-ajuda/arckhe-/
-**Generic example:** https://linnoff88-dev.github.io/arckhe-mapa-ajuda/arckhe-/?config=exemplos/config.vazio.js
+**Live (ARCKHÉ ecosystem example):** https://linnoff88-dev.github.io/arckhe-mapa-ajuda/
+**Generic example:** https://linnoff88-dev.github.io/arckhe-mapa-ajuda/?config=exemplos/config.vazio.js
 
 ## How to use
 
